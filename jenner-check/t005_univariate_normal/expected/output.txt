@@ -1,0 +1,1824 @@
+                                Normal Distribution Analysis for line asssumptions - HP                                1
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  HP
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                 114.9125    Sum Observations          9193
+                            Std Deviation      52.6031702    Variance            2767.09351
+                            Skewness           1.61163413    Kurtosis            2.63391893
+                            Uncorrected SS        1274991    Corrected SS        218600.388
+                            Coeff Variation    45.7767172    Std Error Mean      5.88121322
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     114.9125     Std Deviation           52.60317
+                                 Median    99.0000     Variance                    2767
+                                 Mode      92.0000     Range                  246.00000
+                                                       Interquartile Range     57.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  19.53891    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         295.0
+                                                 99%              295.0
+                                                 95%              241.5
+                                                 90%              170.0
+                                                 75% Q3           140.0
+                                                 50% Median        99.0
+                                                 25% Q1            82.5
+                                                 10%               64.0
+                                                 5%                55.0
+                                                 1%                49.0
+                                                 0% Min            49.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             49        1          238       77
+                                             52       29          245       70
+                                             53        5          263       78
+                                             55        7          280       71
+                                             55        3          295       79
+
+
+
+
+      Fitted Normal Distribution for HP
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        114.9125
+Std Dev     Sigma     52.60317
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.21457806   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.68923387   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq     3.9849144   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     49.00000     -7.46077
+     5.0     55.00000     28.38798
+    10.0     64.00000     47.49882
+    25.0     82.50000     79.43220
+    50.0     99.00000    114.91250
+    75.0    140.00000    150.39280
+    90.0    170.00000    182.32618
+    95.0    241.50000    201.43702
+    99.0    295.00000    237.28577
+
+
+
+                                Normal Distribution Analysis for line asssumptions - HP                                2
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  MPG
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               34.3911017    Sum Observations    2751.28813
+                            Std Deviation      9.18477398    Variance            84.3600731
+                            Skewness           -0.1670131    Kurtosis             -0.640038
+                            Uncorrected SS     101284.276    Corrected SS        6664.44577
+                            Coeff Variation    26.7068327    Std Error Mean      1.02688895
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     34.39110     Std Deviation            9.18477
+                                 Median   35.15273     Variance                84.36007
+                                 Mode     29.62994     Range                   41.59942
+                                                       Interquartile Range     12.18556
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  33.49058    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       53.7007
+                                                 99%            53.7007
+                                                 95%            50.0134
+                                                 90%            45.7156
+                                                 75% Q3         39.7908
+                                                 50% Median     35.1527
+                                                 25% Q1         27.6053
+                                                 10%            22.1884
+                                                 5%             19.1421
+                                                 1%             12.1013
+                                                 0% Min         12.1013
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        12.1013       80         50.0134        2
+                                        18.7628       76         50.0134        3
+                                        19.0863       75         50.0134        7
+                                        19.0863       74         50.5042        5
+                                        19.1979       77         53.7007        1
+
+
+
+                                Normal Distribution Analysis for line asssumptions - HP                                3
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  VOL
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                   99.375    Sum Observations          7950
+                            Std Deviation      21.7525642    Variance            473.174051
+                            Skewness           -0.5842409    Kurtosis             1.1213919
+                            Uncorrected SS         827412    Corrected SS          37380.75
+                            Coeff Variation    21.8893728    Std Error Mean      2.43201062
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      99.3750     Std Deviation           21.75256
+                                 Median   101.0000     Variance               473.17405
+                                 Mode      50.0000     Range                  110.00000
+                                                       Interquartile Range     23.00000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 8.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  40.86125    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           160
+                                                 99%                160
+                                                 95%                130
+                                                 90%                124
+                                                 75% Q3             113
+                                                 50% Median         101
+                                                 25% Q1              90
+                                                 10%                 68
+                                                 5%                  50
+                                                 1%                  50
+                                                 0% Min              50
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             50       78          129       76
+                                             50       71          131       63
+                                             50       66          132       73
+                                             50       26          135       72
+                                             50       18          160       74
+
+
+
+                                Normal Distribution Analysis for line asssumptions - HP                                4
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  SP
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               120.939544    Sum Observations    9675.16353
+                            Std Deviation      13.1931012    Variance             174.05792
+                            Skewness           1.54006341    Kurtosis            3.00507525
+                            Uncorrected SS     1183860.44    Corrected SS        13750.5757
+                            Coeff Variation    10.9088399    Std Error Mean      1.47503356
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     120.9395     Std Deviation           13.19310
+                                 Median   117.9386     Variance               174.05792
+                                 Mode     118.2890     Range                   68.37955
+                                                       Interquartile Range     12.56933
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  81.99105    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                Level          Quantile
+
+                                                100% Max       167.9445
+                                                99%            167.9445
+                                                95%            151.0875
+                                                90%            134.5364
+                                                75% Q3         126.2262
+                                                50% Median     117.9386
+                                                25% Q1         113.6569
+                                                10%            106.8233
+                                                5%             104.3233
+                                                1%              99.5649
+                                                0% Min          99.5649
+
+
+                                                  Extreme Observations
+ 
+                                      ------Lowest------        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        99.5649       29         150.577       77
+                                       102.5985        9         151.599       78
+                                       102.5985        8         158.301       70
+                                       104.1854        1         164.599       71
+                                       104.4613        5         167.944       79
+
+
+
+                                Normal Distribution Analysis for line asssumptions - HP                                5
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  WT
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               32.6160723    Sum Observations    2609.28578
+                            Std Deviation      7.31137536    Variance            53.4562097
+                            Skewness           -0.6125951    Kurtosis             1.1597975
+                            Uncorrected SS     89327.6942    Corrected SS        4223.04056
+                            Coeff Variation    22.4164801    Std Error Mean      0.81743662
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     32.61607     Std Deviation            7.31138
+                                 Median   32.77406     Variance                53.45621
+                                 Mode       .          Range                   37.28489
+                                                       Interquartile Range      7.88476
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  39.90043    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       52.9978
+                                                 99%            52.9978
+                                                 95%            43.0657
+                                                 90%            40.6559
+                                                 75% Q3         37.4829
+                                                 50% Median     32.7741
+                                                 25% Q1         29.5981
+                                                 10%            22.1197
+                                                 5%             15.8354
+                                                 1%             15.7129
+                                                 0% Min         15.7129
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        15.7129       66         42.7782       76
+                                        15.7535       12         43.3531       73
+                                        15.7696       78         43.3910       63
+                                        15.8231       71         44.0131       72
+                                        15.8478        8         52.9978       74
+
+
+                                Normal Distribution Analysis for line asssumptions - MPG                               6
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  HP
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                 114.9125    Sum Observations          9193
+                            Std Deviation      52.6031702    Variance            2767.09351
+                            Skewness           1.61163413    Kurtosis            2.63391893
+                            Uncorrected SS        1274991    Corrected SS        218600.388
+                            Coeff Variation    45.7767172    Std Error Mean      5.88121322
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     114.9125     Std Deviation           52.60317
+                                 Median    99.0000     Variance                    2767
+                                 Mode      92.0000     Range                  246.00000
+                                                       Interquartile Range     57.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  19.53891    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         295.0
+                                                 99%              295.0
+                                                 95%              241.5
+                                                 90%              170.0
+                                                 75% Q3           140.0
+                                                 50% Median        99.0
+                                                 25% Q1            82.5
+                                                 10%               64.0
+                                                 5%                55.0
+                                                 1%                49.0
+                                                 0% Min            49.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             49        1          238       77
+                                             52       29          245       70
+                                             53        5          263       78
+                                             55        7          280       71
+                                             55        3          295       79
+
+
+
+                                Normal Distribution Analysis for line asssumptions - MPG                               7
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  MPG
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               34.3911017    Sum Observations    2751.28813
+                            Std Deviation      9.18477398    Variance            84.3600731
+                            Skewness           -0.1670131    Kurtosis             -0.640038
+                            Uncorrected SS     101284.276    Corrected SS        6664.44577
+                            Coeff Variation    26.7068327    Std Error Mean      1.02688895
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     34.39110     Std Deviation            9.18477
+                                 Median   35.15273     Variance                84.36007
+                                 Mode     29.62994     Range                   41.59942
+                                                       Interquartile Range     12.18556
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  33.49058    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       53.7007
+                                                 99%            53.7007
+                                                 95%            50.0134
+                                                 90%            45.7156
+                                                 75% Q3         39.7908
+                                                 50% Median     35.1527
+                                                 25% Q1         27.6053
+                                                 10%            22.1884
+                                                 5%             19.1421
+                                                 1%             12.1013
+                                                 0% Min         12.1013
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        12.1013       80         50.0134        2
+                                        18.7628       76         50.0134        3
+                                        19.0863       75         50.0134        7
+                                        19.0863       74         50.5042        5
+                                        19.1979       77         53.7007        1
+
+
+
+
+      Fitted Normal Distribution for MPG
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu         34.3911
+Std Dev     Sigma     9.184774
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.09551756   Pr > D         0.071
+Cramer-von Mises    W-Sq    0.10611294   Pr > W-Sq      0.094
+Anderson-Darling    A-Sq    0.63492704   Pr > A-Sq      0.096
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     12.10126     13.02412
+     5.0     19.14211     19.28349
+    10.0     22.18844     22.62034
+    25.0     27.60526     28.19607
+    50.0     35.15273     34.39110
+    75.0     39.79082     40.58614
+    90.0     45.71561     46.16186
+    95.0     50.01340     49.49871
+    99.0     53.70068     55.75808
+
+
+
+                                Normal Distribution Analysis for line asssumptions - MPG                               8
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  VOL
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                   99.375    Sum Observations          7950
+                            Std Deviation      21.7525642    Variance            473.174051
+                            Skewness           -0.5842409    Kurtosis             1.1213919
+                            Uncorrected SS         827412    Corrected SS          37380.75
+                            Coeff Variation    21.8893728    Std Error Mean      2.43201062
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      99.3750     Std Deviation           21.75256
+                                 Median   101.0000     Variance               473.17405
+                                 Mode      50.0000     Range                  110.00000
+                                                       Interquartile Range     23.00000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 8.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  40.86125    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           160
+                                                 99%                160
+                                                 95%                130
+                                                 90%                124
+                                                 75% Q3             113
+                                                 50% Median         101
+                                                 25% Q1              90
+                                                 10%                 68
+                                                 5%                  50
+                                                 1%                  50
+                                                 0% Min              50
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             50       78          129       76
+                                             50       71          131       63
+                                             50       66          132       73
+                                             50       26          135       72
+                                             50       18          160       74
+
+
+
+                                Normal Distribution Analysis for line asssumptions - MPG                               9
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  SP
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               120.939544    Sum Observations    9675.16353
+                            Std Deviation      13.1931012    Variance             174.05792
+                            Skewness           1.54006341    Kurtosis            3.00507525
+                            Uncorrected SS     1183860.44    Corrected SS        13750.5757
+                            Coeff Variation    10.9088399    Std Error Mean      1.47503356
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     120.9395     Std Deviation           13.19310
+                                 Median   117.9386     Variance               174.05792
+                                 Mode     118.2890     Range                   68.37955
+                                                       Interquartile Range     12.56933
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  81.99105    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                Level          Quantile
+
+                                                100% Max       167.9445
+                                                99%            167.9445
+                                                95%            151.0875
+                                                90%            134.5364
+                                                75% Q3         126.2262
+                                                50% Median     117.9386
+                                                25% Q1         113.6569
+                                                10%            106.8233
+                                                5%             104.3233
+                                                1%              99.5649
+                                                0% Min          99.5649
+
+
+                                                  Extreme Observations
+ 
+                                      ------Lowest------        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        99.5649       29         150.577       77
+                                       102.5985        9         151.599       78
+                                       102.5985        8         158.301       70
+                                       104.1854        1         164.599       71
+                                       104.4613        5         167.944       79
+
+
+
+                                Normal Distribution Analysis for line asssumptions - MPG                              10
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  WT
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               32.6160723    Sum Observations    2609.28578
+                            Std Deviation      7.31137536    Variance            53.4562097
+                            Skewness           -0.6125951    Kurtosis             1.1597975
+                            Uncorrected SS     89327.6942    Corrected SS        4223.04056
+                            Coeff Variation    22.4164801    Std Error Mean      0.81743662
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     32.61607     Std Deviation            7.31138
+                                 Median   32.77406     Variance                53.45621
+                                 Mode       .          Range                   37.28489
+                                                       Interquartile Range      7.88476
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  39.90043    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       52.9978
+                                                 99%            52.9978
+                                                 95%            43.0657
+                                                 90%            40.6559
+                                                 75% Q3         37.4829
+                                                 50% Median     32.7741
+                                                 25% Q1         29.5981
+                                                 10%            22.1197
+                                                 5%             15.8354
+                                                 1%             15.7129
+                                                 0% Min         15.7129
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        15.7129       66         42.7782       76
+                                        15.7535       12         43.3531       73
+                                        15.7696       78         43.3910       63
+                                        15.8231       71         44.0131       72
+                                        15.8478        8         52.9978       74
+
+
+                                Normal Distribution Analysis for line asssumptions - VOL                              11
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  HP
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                 114.9125    Sum Observations          9193
+                            Std Deviation      52.6031702    Variance            2767.09351
+                            Skewness           1.61163413    Kurtosis            2.63391893
+                            Uncorrected SS        1274991    Corrected SS        218600.388
+                            Coeff Variation    45.7767172    Std Error Mean      5.88121322
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     114.9125     Std Deviation           52.60317
+                                 Median    99.0000     Variance                    2767
+                                 Mode      92.0000     Range                  246.00000
+                                                       Interquartile Range     57.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  19.53891    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         295.0
+                                                 99%              295.0
+                                                 95%              241.5
+                                                 90%              170.0
+                                                 75% Q3           140.0
+                                                 50% Median        99.0
+                                                 25% Q1            82.5
+                                                 10%               64.0
+                                                 5%                55.0
+                                                 1%                49.0
+                                                 0% Min            49.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             49        1          238       77
+                                             52       29          245       70
+                                             53        5          263       78
+                                             55        7          280       71
+                                             55        3          295       79
+
+
+
+                                Normal Distribution Analysis for line asssumptions - VOL                              12
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  MPG
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               34.3911017    Sum Observations    2751.28813
+                            Std Deviation      9.18477398    Variance            84.3600731
+                            Skewness           -0.1670131    Kurtosis             -0.640038
+                            Uncorrected SS     101284.276    Corrected SS        6664.44577
+                            Coeff Variation    26.7068327    Std Error Mean      1.02688895
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     34.39110     Std Deviation            9.18477
+                                 Median   35.15273     Variance                84.36007
+                                 Mode     29.62994     Range                   41.59942
+                                                       Interquartile Range     12.18556
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  33.49058    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       53.7007
+                                                 99%            53.7007
+                                                 95%            50.0134
+                                                 90%            45.7156
+                                                 75% Q3         39.7908
+                                                 50% Median     35.1527
+                                                 25% Q1         27.6053
+                                                 10%            22.1884
+                                                 5%             19.1421
+                                                 1%             12.1013
+                                                 0% Min         12.1013
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        12.1013       80         50.0134        2
+                                        18.7628       76         50.0134        3
+                                        19.0863       75         50.0134        7
+                                        19.0863       74         50.5042        5
+                                        19.1979       77         53.7007        1
+
+
+
+                                Normal Distribution Analysis for line asssumptions - VOL                              13
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  VOL
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                   99.375    Sum Observations          7950
+                            Std Deviation      21.7525642    Variance            473.174051
+                            Skewness           -0.5842409    Kurtosis             1.1213919
+                            Uncorrected SS         827412    Corrected SS          37380.75
+                            Coeff Variation    21.8893728    Std Error Mean      2.43201062
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      99.3750     Std Deviation           21.75256
+                                 Median   101.0000     Variance               473.17405
+                                 Mode      50.0000     Range                  110.00000
+                                                       Interquartile Range     23.00000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 8.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  40.86125    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           160
+                                                 99%                160
+                                                 95%                130
+                                                 90%                124
+                                                 75% Q3             113
+                                                 50% Median         101
+                                                 25% Q1              90
+                                                 10%                 68
+                                                 5%                  50
+                                                 1%                  50
+                                                 0% Min              50
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             50       78          129       76
+                                             50       71          131       63
+                                             50       66          132       73
+                                             50       26          135       72
+                                             50       18          160       74
+
+
+
+
+      Fitted Normal Distribution for VOL
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu          99.375
+Std Dev     Sigma     21.75256
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.16932028   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.29620826   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    2.26500981   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     50.00000     48.77097
+     5.0     50.00000     63.59522
+    10.0     68.00000     71.49797
+    25.0     90.00000     84.70312
+    50.0    101.00000     99.37500
+    75.0    113.00000    114.04688
+    90.0    124.00000    127.25203
+    95.0    130.00000    135.15478
+    99.0    160.00000    149.97903
+
+
+
+                                Normal Distribution Analysis for line asssumptions - VOL                              14
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  SP
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               120.939544    Sum Observations    9675.16353
+                            Std Deviation      13.1931012    Variance             174.05792
+                            Skewness           1.54006341    Kurtosis            3.00507525
+                            Uncorrected SS     1183860.44    Corrected SS        13750.5757
+                            Coeff Variation    10.9088399    Std Error Mean      1.47503356
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     120.9395     Std Deviation           13.19310
+                                 Median   117.9386     Variance               174.05792
+                                 Mode     118.2890     Range                   68.37955
+                                                       Interquartile Range     12.56933
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  81.99105    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                Level          Quantile
+
+                                                100% Max       167.9445
+                                                99%            167.9445
+                                                95%            151.0875
+                                                90%            134.5364
+                                                75% Q3         126.2262
+                                                50% Median     117.9386
+                                                25% Q1         113.6569
+                                                10%            106.8233
+                                                5%             104.3233
+                                                1%              99.5649
+                                                0% Min          99.5649
+
+
+                                                  Extreme Observations
+ 
+                                      ------Lowest------        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        99.5649       29         150.577       77
+                                       102.5985        9         151.599       78
+                                       102.5985        8         158.301       70
+                                       104.1854        1         164.599       71
+                                       104.4613        5         167.944       79
+
+
+
+                                Normal Distribution Analysis for line asssumptions - VOL                              15
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  WT
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               32.6160723    Sum Observations    2609.28578
+                            Std Deviation      7.31137536    Variance            53.4562097
+                            Skewness           -0.6125951    Kurtosis             1.1597975
+                            Uncorrected SS     89327.6942    Corrected SS        4223.04056
+                            Coeff Variation    22.4164801    Std Error Mean      0.81743662
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     32.61607     Std Deviation            7.31138
+                                 Median   32.77406     Variance                53.45621
+                                 Mode       .          Range                   37.28489
+                                                       Interquartile Range      7.88476
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  39.90043    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       52.9978
+                                                 99%            52.9978
+                                                 95%            43.0657
+                                                 90%            40.6559
+                                                 75% Q3         37.4829
+                                                 50% Median     32.7741
+                                                 25% Q1         29.5981
+                                                 10%            22.1197
+                                                 5%             15.8354
+                                                 1%             15.7129
+                                                 0% Min         15.7129
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        15.7129       66         42.7782       76
+                                        15.7535       12         43.3531       73
+                                        15.7696       78         43.3910       63
+                                        15.8231       71         44.0131       72
+                                        15.8478        8         52.9978       74
+
+
+                                Normal Distribution Analysis for line asssumptions - SP                               16
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  HP
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                 114.9125    Sum Observations          9193
+                            Std Deviation      52.6031702    Variance            2767.09351
+                            Skewness           1.61163413    Kurtosis            2.63391893
+                            Uncorrected SS        1274991    Corrected SS        218600.388
+                            Coeff Variation    45.7767172    Std Error Mean      5.88121322
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     114.9125     Std Deviation           52.60317
+                                 Median    99.0000     Variance                    2767
+                                 Mode      92.0000     Range                  246.00000
+                                                       Interquartile Range     57.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  19.53891    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         295.0
+                                                 99%              295.0
+                                                 95%              241.5
+                                                 90%              170.0
+                                                 75% Q3           140.0
+                                                 50% Median        99.0
+                                                 25% Q1            82.5
+                                                 10%               64.0
+                                                 5%                55.0
+                                                 1%                49.0
+                                                 0% Min            49.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             49        1          238       77
+                                             52       29          245       70
+                                             53        5          263       78
+                                             55        7          280       71
+                                             55        3          295       79
+
+
+
+                                Normal Distribution Analysis for line asssumptions - SP                               17
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  MPG
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               34.3911017    Sum Observations    2751.28813
+                            Std Deviation      9.18477398    Variance            84.3600731
+                            Skewness           -0.1670131    Kurtosis             -0.640038
+                            Uncorrected SS     101284.276    Corrected SS        6664.44577
+                            Coeff Variation    26.7068327    Std Error Mean      1.02688895
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     34.39110     Std Deviation            9.18477
+                                 Median   35.15273     Variance                84.36007
+                                 Mode     29.62994     Range                   41.59942
+                                                       Interquartile Range     12.18556
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  33.49058    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       53.7007
+                                                 99%            53.7007
+                                                 95%            50.0134
+                                                 90%            45.7156
+                                                 75% Q3         39.7908
+                                                 50% Median     35.1527
+                                                 25% Q1         27.6053
+                                                 10%            22.1884
+                                                 5%             19.1421
+                                                 1%             12.1013
+                                                 0% Min         12.1013
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        12.1013       80         50.0134        2
+                                        18.7628       76         50.0134        3
+                                        19.0863       75         50.0134        7
+                                        19.0863       74         50.5042        5
+                                        19.1979       77         53.7007        1
+
+
+
+                                Normal Distribution Analysis for line asssumptions - SP                               18
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  VOL
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                   99.375    Sum Observations          7950
+                            Std Deviation      21.7525642    Variance            473.174051
+                            Skewness           -0.5842409    Kurtosis             1.1213919
+                            Uncorrected SS         827412    Corrected SS          37380.75
+                            Coeff Variation    21.8893728    Std Error Mean      2.43201062
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      99.3750     Std Deviation           21.75256
+                                 Median   101.0000     Variance               473.17405
+                                 Mode      50.0000     Range                  110.00000
+                                                       Interquartile Range     23.00000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 8.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  40.86125    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           160
+                                                 99%                160
+                                                 95%                130
+                                                 90%                124
+                                                 75% Q3             113
+                                                 50% Median         101
+                                                 25% Q1              90
+                                                 10%                 68
+                                                 5%                  50
+                                                 1%                  50
+                                                 0% Min              50
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             50       78          129       76
+                                             50       71          131       63
+                                             50       66          132       73
+                                             50       26          135       72
+                                             50       18          160       74
+
+
+
+                                Normal Distribution Analysis for line asssumptions - SP                               19
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  SP
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               120.939544    Sum Observations    9675.16353
+                            Std Deviation      13.1931012    Variance             174.05792
+                            Skewness           1.54006341    Kurtosis            3.00507525
+                            Uncorrected SS     1183860.44    Corrected SS        13750.5757
+                            Coeff Variation    10.9088399    Std Error Mean      1.47503356
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     120.9395     Std Deviation           13.19310
+                                 Median   117.9386     Variance               174.05792
+                                 Mode     118.2890     Range                   68.37955
+                                                       Interquartile Range     12.56933
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  81.99105    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                Level          Quantile
+
+                                                100% Max       167.9445
+                                                99%            167.9445
+                                                95%            151.0875
+                                                90%            134.5364
+                                                75% Q3         126.2262
+                                                50% Median     117.9386
+                                                25% Q1         113.6569
+                                                10%            106.8233
+                                                5%             104.3233
+                                                1%              99.5649
+                                                0% Min          99.5649
+
+
+                                                  Extreme Observations
+ 
+                                      ------Lowest------        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        99.5649       29         150.577       77
+                                       102.5985        9         151.599       78
+                                       102.5985        8         158.301       70
+                                       104.1854        1         164.599       71
+                                       104.4613        5         167.944       79
+
+
+
+
+      Fitted Normal Distribution for SP
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        120.9395
+Std Dev     Sigma      13.1931
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.17730224   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.55969805   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    3.13389434   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     99.56491     90.24780
+     5.0    104.32331     99.23882
+    10.0    106.82331    104.03190
+    25.0    113.65688    112.04093
+    50.0    117.93862    120.93954
+    75.0    126.22621    129.83816
+    90.0    134.53643    137.84718
+    95.0    151.08755    142.64026
+    99.0    167.94446    151.63129
+
+
+
+                                Normal Distribution Analysis for line asssumptions - SP                               20
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  WT
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               32.6160723    Sum Observations    2609.28578
+                            Std Deviation      7.31137536    Variance            53.4562097
+                            Skewness           -0.6125951    Kurtosis             1.1597975
+                            Uncorrected SS     89327.6942    Corrected SS        4223.04056
+                            Coeff Variation    22.4164801    Std Error Mean      0.81743662
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     32.61607     Std Deviation            7.31138
+                                 Median   32.77406     Variance                53.45621
+                                 Mode       .          Range                   37.28489
+                                                       Interquartile Range      7.88476
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  39.90043    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       52.9978
+                                                 99%            52.9978
+                                                 95%            43.0657
+                                                 90%            40.6559
+                                                 75% Q3         37.4829
+                                                 50% Median     32.7741
+                                                 25% Q1         29.5981
+                                                 10%            22.1197
+                                                 5%             15.8354
+                                                 1%             15.7129
+                                                 0% Min         15.7129
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        15.7129       66         42.7782       76
+                                        15.7535       12         43.3531       73
+                                        15.7696       78         43.3910       63
+                                        15.8231       71         44.0131       72
+                                        15.8478        8         52.9978       74
+
+
+                                 Normal Distribution Analysis for line assumptions - WT                               21
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  HP
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                 114.9125    Sum Observations          9193
+                            Std Deviation      52.6031702    Variance            2767.09351
+                            Skewness           1.61163413    Kurtosis            2.63391893
+                            Uncorrected SS        1274991    Corrected SS        218600.388
+                            Coeff Variation    45.7767172    Std Error Mean      5.88121322
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     114.9125     Std Deviation           52.60317
+                                 Median    99.0000     Variance                    2767
+                                 Mode      92.0000     Range                  246.00000
+                                                       Interquartile Range     57.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  19.53891    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         295.0
+                                                 99%              295.0
+                                                 95%              241.5
+                                                 90%              170.0
+                                                 75% Q3           140.0
+                                                 50% Median        99.0
+                                                 25% Q1            82.5
+                                                 10%               64.0
+                                                 5%                55.0
+                                                 1%                49.0
+                                                 0% Min            49.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             49        1          238       77
+                                             52       29          245       70
+                                             53        5          263       78
+                                             55        7          280       71
+                                             55        3          295       79
+
+
+
+                                 Normal Distribution Analysis for line assumptions - WT                               22
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  MPG
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               34.3911017    Sum Observations    2751.28813
+                            Std Deviation      9.18477398    Variance            84.3600731
+                            Skewness           -0.1670131    Kurtosis             -0.640038
+                            Uncorrected SS     101284.276    Corrected SS        6664.44577
+                            Coeff Variation    26.7068327    Std Error Mean      1.02688895
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     34.39110     Std Deviation            9.18477
+                                 Median   35.15273     Variance                84.36007
+                                 Mode     29.62994     Range                   41.59942
+                                                       Interquartile Range     12.18556
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  33.49058    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       53.7007
+                                                 99%            53.7007
+                                                 95%            50.0134
+                                                 90%            45.7156
+                                                 75% Q3         39.7908
+                                                 50% Median     35.1527
+                                                 25% Q1         27.6053
+                                                 10%            22.1884
+                                                 5%             19.1421
+                                                 1%             12.1013
+                                                 0% Min         12.1013
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        12.1013       80         50.0134        2
+                                        18.7628       76         50.0134        3
+                                        19.0863       75         50.0134        7
+                                        19.0863       74         50.5042        5
+                                        19.1979       77         53.7007        1
+
+
+
+                                 Normal Distribution Analysis for line assumptions - WT                               23
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  VOL
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean                   99.375    Sum Observations          7950
+                            Std Deviation      21.7525642    Variance            473.174051
+                            Skewness           -0.5842409    Kurtosis             1.1213919
+                            Uncorrected SS         827412    Corrected SS          37380.75
+                            Coeff Variation    21.8893728    Std Error Mean      2.43201062
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      99.3750     Std Deviation           21.75256
+                                 Median   101.0000     Variance               473.17405
+                                 Mode      50.0000     Range                  110.00000
+                                                       Interquartile Range     23.00000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 8.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  40.86125    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max           160
+                                                 99%                160
+                                                 95%                130
+                                                 90%                124
+                                                 75% Q3             113
+                                                 50% Median         101
+                                                 25% Q1              90
+                                                 10%                 68
+                                                 5%                  50
+                                                 1%                  50
+                                                 0% Min              50
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             50       78          129       76
+                                             50       71          131       63
+                                             50       66          132       73
+                                             50       26          135       72
+                                             50       18          160       74
+
+
+
+                                 Normal Distribution Analysis for line assumptions - WT                               24
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  SP
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               120.939544    Sum Observations    9675.16353
+                            Std Deviation      13.1931012    Variance             174.05792
+                            Skewness           1.54006341    Kurtosis            3.00507525
+                            Uncorrected SS     1183860.44    Corrected SS        13750.5757
+                            Coeff Variation    10.9088399    Std Error Mean      1.47503356
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     120.9395     Std Deviation           13.19310
+                                 Median   117.9386     Variance               174.05792
+                                 Mode     118.2890     Range                   68.37955
+                                                       Interquartile Range     12.56933
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  81.99105    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                Level          Quantile
+
+                                                100% Max       167.9445
+                                                99%            167.9445
+                                                95%            151.0875
+                                                90%            134.5364
+                                                75% Q3         126.2262
+                                                50% Median     117.9386
+                                                25% Q1         113.6569
+                                                10%            106.8233
+                                                5%             104.3233
+                                                1%              99.5649
+                                                0% Min          99.5649
+
+
+                                                  Extreme Observations
+ 
+                                      ------Lowest------        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        99.5649       29         150.577       77
+                                       102.5985        9         151.599       78
+                                       102.5985        8         158.301       70
+                                       104.1854        1         164.599       71
+                                       104.4613        5         167.944       79
+
+
+
+                                 Normal Distribution Analysis for line assumptions - WT                               25
+                                                                                   08:15 Sunday, December 27, 2026
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  WT
+
+                                                        Moments
+
+                            N                          80    Sum Weights                 80
+                            Mean               32.6160723    Sum Observations    2609.28578
+                            Std Deviation      7.31137536    Variance            53.4562097
+                            Skewness           -0.6125951    Kurtosis             1.1597975
+                            Uncorrected SS     89327.6942    Corrected SS        4223.04056
+                            Coeff Variation    22.4164801    Std Error Mean      0.81743662
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     32.61607     Std Deviation            7.31138
+                                 Median   32.77406     Variance                53.45621
+                                 Mode       .          Range                   37.28489
+                                                       Interquartile Range      7.88476
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  39.90043    Pr > |t|    <.0001
+                                    Sign           M        40    Pr >= |M|   <.0001
+                                    Signed Rank    S      1620    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       52.9978
+                                                 99%            52.9978
+                                                 95%            43.0657
+                                                 90%            40.6559
+                                                 75% Q3         37.4829
+                                                 50% Median     32.7741
+                                                 25% Q1         29.5981
+                                                 10%            22.1197
+                                                 5%             15.8354
+                                                 1%             15.7129
+                                                 0% Min         15.7129
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        15.7129       66         42.7782       76
+                                        15.7535       12         43.3531       73
+                                        15.7696       78         43.3910       63
+                                        15.8231       71         44.0131       72
+                                        15.8478        8         52.9978       74
+
+
+
+
+      Fitted Normal Distribution for WT
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        32.61607
+Std Dev     Sigma     7.311375
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.15856389   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.29941589   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    2.28061291   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     15.71286     15.60727
+     5.0     15.83541     20.58993
+    10.0     22.11970     23.24617
+    25.0     29.59815     27.68462
+    50.0     32.77406     32.61607
+    75.0     37.48291     37.54752
+    90.0     40.65595     41.98598
+    95.0     43.06567     44.64221
+    99.0     52.99775     49.62487
+

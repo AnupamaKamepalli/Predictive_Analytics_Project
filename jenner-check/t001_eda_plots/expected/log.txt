@@ -1,0 +1,99 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* the script writes to a MODEL library; point it at a scratch folder */
+4          libname model "%sysfunc(pathname(work))";
+NOTE: Libref MODEL refers to the same physical library as WORK.
+NOTE: Libref MODEL was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_5ad30db279454d2eb9a3435b5b2e7a4d/work/7e7b5f01-334a-466d-9cf3-9ad371bde114
+5
+6
+7          data newdata;
+8          input HP	MPG	VOL	SP	WT;
+9          datalines;
+91         ;
+
+NOTE: The data set WORK.NEWDATA has 81 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92         Proc print data = newdata;
+93         Title "My Newdata";
+94         Run;
+
+NOTE: There were 81 observations read from the data set WORK.NEWDATA.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+95
+96         PROC SGPLOT  DATA = newdata;
+97            VBOX HP;
+98            title 'Box Plot - hp';
+99         RUN;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+100
+101        PROC SGPLOT  DATA = newdata;
+102           VBOX VOL;
+103           title 'Box Plot - VOL';
+104        RUN;
+NOTE: Listing image output written to ./ods_output/sgplot1.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+105
+106        PROC SGPLOT  DATA = newdata;
+107           VBOX SP;
+108           title 'Box Plot - SP';
+109        RUN;
+NOTE: Listing image output written to ./ods_output/sgplot2.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+110
+111        PROC SGPLOT  DATA = newdata;
+112           VBOX WT;
+113           title 'Box Plot - WT';
+114        RUN;
+NOTE: Listing image output written to ./ods_output/sgplot3.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+115
+116        PROC SGPLOT  DATA = newdata;
+117           VBOX MPG;
+118           title 'Box Plot - MPG';
+119        RUN;
+NOTE: Listing image output written to ./ods_output/sgplot4.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+120
+121        pROC sgscatter  DATA = newdata;
+122           matrix HP	MPG	VOL	SP	WT;
+123
+124           title 'Scatter Plot: Correlation Graph - t1';
+125        RUN;
+NOTE: PROCEDURE SGSCATTER used (Total process time):
+      real time           0.14 seconds
+      cpu time            0.14 seconds
+      
+
+126

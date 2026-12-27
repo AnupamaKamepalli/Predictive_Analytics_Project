@@ -1,0 +1,89 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* the script writes to a MODEL library; point it at a scratch folder */
+4          libname model "%sysfunc(pathname(work))";
+NOTE: Libref MODEL refers to the same physical library as WORK.
+NOTE: Libref MODEL was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_9612bae01e9d462bbb6b5a1c1c64b9a2/work/89adef86-6b26-4923-b0b0-04b52a8a571f
+5
+6
+7          data newdata;
+8          input HP	MPG	VOL	SP	WT;
+9          datalines;
+91         ;
+
+NOTE: The data set WORK.NEWDATA has 81 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92         Data newdataWithObs77Removed;
+93         set newdata;
+94         if _n_ = 77 then delete; /***_n_ is a SAS variable which counts observations**/
+95
+96         proc univariate data=newdataWithObs77Removed;
+
+NOTE: There were 81 observations read from the data set WORK.NEWDATA.
+NOTE: The data set WORK.NEWDATAWITHOBS77REMOVED has 80 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+97            histogram HP / NORMAL;
+98            title "Normal Distribution Analysis for line asssumptions - HP";
+99         run;
+NOTE: There were 80 observations read from the data set WORK.NEWDATAWITHOBS77REMOVED.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+100
+101        proc univariate data=newdataWithObs77Removed;
+102           histogram MPG / NORMAL;
+103           title "Normal Distribution Analysis for line asssumptions - MPG";
+104        run;
+NOTE: There were 80 observations read from the data set WORK.NEWDATAWITHOBS77REMOVED.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+105
+106        proc univariate data=newdataWithObs77Removed;
+107           histogram VOL / NORMAL;
+108           title "Normal Distribution Analysis for line asssumptions - VOL";
+109        run;
+NOTE: There were 80 observations read from the data set WORK.NEWDATAWITHOBS77REMOVED.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+110
+111        proc univariate data=newdataWithObs77Removed;
+112           histogram SP / NORMAL;
+113           title "Normal Distribution Analysis for line asssumptions - SP";
+114        run;
+NOTE: There were 80 observations read from the data set WORK.NEWDATAWITHOBS77REMOVED.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+115
+116        proc univariate data=newdataWithObs77Removed;
+117           histogram WT / NORMAL;
+118           title "Normal Distribution Analysis for line assumptions - WT";
+119        run;
+NOTE: There were 80 observations read from the data set WORK.NEWDATAWITHOBS77REMOVED.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+120

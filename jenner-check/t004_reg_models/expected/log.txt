@@ -1,0 +1,73 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* the script writes to a MODEL library; point it at a scratch folder */
+4          libname model "%sysfunc(pathname(work))";
+NOTE: Libref MODEL refers to the same physical library as WORK.
+NOTE: Libref MODEL was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_cad4e8aa7af044cfbcba9044938fda5f/work/f907d487-beef-4844-a321-97d36568e931
+5
+6
+7          data newdata;
+8          input HP	MPG	VOL	SP	WT;
+9          datalines;
+91         ;
+
+NOTE: The data set WORK.NEWDATA has 81 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92         ods output ParameterEstimates (persist) = r;
+93         proc reg data = newdata;
+94         model MPG = HP VOL SP WT;
+95           output out=MODEL.CAR;
+96           title "Regression with all Required Statistics to perform EDA";
+97         run;
+98
+99         proc reg data = newdata;
+NOTE: The data set MODEL.CAR has 81 observations and 5 variables.
+NOTE: The data set WORK.R has 5 observations and 8 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+100        model MPG = VOL;
+101          output out=MODEL.CARV;
+102          title " volume parameter statistics";
+103        run;
+104
+105        proc reg data = newdata;
+NOTE: The data set MODEL.CARV has 81 observations and 5 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+106        model MPG = WT;
+107          output out=MODEL.CARW;
+108          title " weight parameter statistics";
+109        run;
+110
+111        proc reg data = newdata;
+NOTE: The data set MODEL.CARW has 81 observations and 5 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+112        model MPG = VOL WT;
+113          output out=MODEL.CARVW;
+114          title " Combine volume + weight parameter statistics";
+115        run;
+116        ods output close;
+NOTE: The data set MODEL.CARVW has 81 observations and 5 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+NOTE: ODS OUTPUT: All output destinations closed.

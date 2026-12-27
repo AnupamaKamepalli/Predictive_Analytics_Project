@@ -1,0 +1,78 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* the script writes to a MODEL library; point it at a scratch folder */
+4          libname model "%sysfunc(pathname(work))";
+NOTE: Libref MODEL refers to the same physical library as WORK.
+NOTE: Libref MODEL was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_0f7951de4ba14b08a4fffdf757f49b34/work/95bcdb95-862c-457b-a890-da8c09933ec4
+5
+6
+7          data newdata;
+8          input HP	MPG	VOL	SP	WT;
+9          datalines;
+91         ;
+
+NOTE: The data set WORK.NEWDATA has 81 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92         ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+93         title 'partial Correlation between HP & MPG';
+94
+95         proc corr data=newdata plots=scatter(alpha=.20 .30);
+96            var HP SP;
+97            partial MPG VOL WT;
+98         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+99
+100        proc corr data=newdata plots=scatter(alpha=.20 .30);
+101           var VOL WT;
+102           partial HP MPG SP;
+103        title 'partial Correlation between VOL WT';
+104        run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+105
+106        proc corr data=newdata plots=scatter(alpha=.20 .30);
+107           var HP	MPG	;
+108           partial VOL	SP	WT;
+109        title 'partial Correlation between HP MPG';
+110        run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+111
+112        proc corr data=newdata plots=scatter(alpha=.20 .30);
+113           var HP	VOL	;
+114           partial MPG	SP	WT;
+115        title 'partial Correlation between HP VOL';
+116        run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+117
+118        proc corr data=newdata plots=scatter(alpha=.20 .30);
+119           var HP	WT	;
+120           partial MPG	VOL SP;
+121        title 'partial Correlation between HP WT';
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
