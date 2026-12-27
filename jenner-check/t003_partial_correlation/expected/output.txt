@@ -1,0 +1,154 @@
+                                          partial Correlation between HP & MPG     08:14 Sunday, December 27, 2026     1
+
+                                                   The CORR Procedure
+
+                                      3  Partial Variables:  MPG      VOL      WT
+                                      2          Variables:  HP       SP
+
+
+                                                   Simple Statistics
+
+                                                                                            Partial     Partial
+         Variable         N        Mean     Std Dev         Sum     Minimum     Maximum    Variance     Std Dev
+
+         MPG             81    34.42208     9.13144        2788    12.10126    53.70068
+         VOL             81    98.76543    22.30150        8000    50.00000   160.00000
+         WT              81    32.41258     7.49281        2625    15.71286    52.99775
+         HP              81   117.46914    57.11350        9515    49.00000   322.00000  1164.72044    34.12800
+         SP              81   121.54027    14.18143        9845    99.56491   169.59851    89.94880     9.48413
+
+
+                                    Pearson Partial Correlation Coefficients, N = 81
+                                          Prob > |r| under H0: Partial Rho=0
+
+                                                           HP            SP
+
+                                             HP       1.00000       0.94484
+                                                                     <.0001
+
+                                             SP       0.94484       1.00000
+                                                       <.0001
+
+                                           partial Correlation between VOL WT      08:14 Sunday, December 27, 2026     2
+
+                                                   The CORR Procedure
+
+                                      3  Partial Variables:  HP       MPG      SP
+                                      2          Variables:  VOL      WT
+
+
+                                                   Simple Statistics
+
+                                                                                            Partial     Partial
+         Variable         N        Mean     Std Dev         Sum     Minimum     Maximum    Variance     Std Dev
+
+         HP              81   117.46914    57.11350        9515    49.00000   322.00000
+         MPG             81    34.42208     9.13144        2788    12.10126    53.70068
+         SP              81   121.54027    14.18143        9845    99.56491   169.59851
+         VOL             81    98.76543    22.30150        8000    50.00000   160.00000   248.85150    15.77503
+         WT              81    32.41258     7.49281        2625    15.71286    52.99775    28.16690     5.30725
+
+
+                                    Pearson Partial Correlation Coefficients, N = 81
+                                          Prob > |r| under H0: Partial Rho=0
+
+                                                          VOL            WT
+
+                                            VOL       1.00000       0.99838
+                                                                     <.0001
+
+                                            WT        0.99838       1.00000
+                                                       <.0001
+
+                                           partial Correlation between HP MPG      08:14 Sunday, December 27, 2026     3
+
+                                                   The CORR Procedure
+
+                                      3  Partial Variables:  VOL      SP       WT
+                                      2          Variables:  HP       MPG
+
+
+                                                   Simple Statistics
+
+                                                                                            Partial     Partial
+         Variable         N        Mean     Std Dev         Sum     Minimum     Maximum    Variance     Std Dev
+
+         VOL             81    98.76543    22.30150        8000    50.00000   160.00000
+         SP              81   121.54027    14.18143        9845    99.56491   169.59851
+         WT              81    32.41258     7.49281        2625    15.71286    52.99775
+         HP              81   117.46914    57.11350        9515    49.00000   322.00000   170.07633    13.04133
+         MPG             81    34.42208     9.13144        2788    12.10126    53.70068    27.05724     5.20166
+
+
+                                    Pearson Partial Correlation Coefficients, N = 81
+                                          Prob > |r| under H0: Partial Rho=0
+
+                                                           HP           MPG
+
+                                            HP        1.00000      -0.51508
+                                                                     <.0001
+
+                                            MPG      -0.51508       1.00000
+                                                       <.0001
+
+                                           partial Correlation between HP VOL      08:14 Sunday, December 27, 2026     4
+
+                                                   The CORR Procedure
+
+                                      3  Partial Variables:  MPG      SP       WT
+                                      2          Variables:  HP       VOL
+
+
+                                                   Simple Statistics
+
+                                                                                            Partial     Partial
+         Variable         N        Mean     Std Dev         Sum     Minimum     Maximum    Variance     Std Dev
+
+         MPG             81    34.42208     9.13144        2788    12.10126    53.70068
+         SP              81   121.54027    14.18143        9845    99.56491   169.59851
+         WT              81    32.41258     7.49281        2625    15.71286    52.99775
+         HP              81   117.46914    57.11350        9515    49.00000   322.00000   125.71955    11.21247
+         VOL             81    98.76543    22.30150        8000    50.00000   160.00000     0.81014     0.90008
+
+
+                                    Pearson Partial Correlation Coefficients, N = 81
+                                          Prob > |r| under H0: Partial Rho=0
+
+                                                           HP           VOL
+
+                                            HP        1.00000       0.07803
+                                                                     0.4971
+
+                                            VOL       0.07803       1.00000
+                                                       0.4971
+
+                                           partial Correlation between HP WT       08:14 Sunday, December 27, 2026     5
+
+                                                   The CORR Procedure
+
+                                      3  Partial Variables:  MPG      VOL      SP
+                                      2          Variables:  HP       WT
+
+
+                                                   Simple Statistics
+
+                                                                                            Partial     Partial
+         Variable         N        Mean     Std Dev         Sum     Minimum     Maximum    Variance     Std Dev
+
+         MPG             81    34.42208     9.13144        2788    12.10126    53.70068
+         VOL             81    98.76543    22.30150        8000    50.00000   160.00000
+         SP              81   121.54027    14.18143        9845    99.56491   169.59851
+         HP              81   117.46914    57.11350        9515    49.00000   322.00000   126.28117    11.23749
+         WT              81    32.41258     7.49281        2625    15.71286    52.99775     0.09211     0.30349
+
+
+                                    Pearson Partial Correlation Coefficients, N = 81
+                                          Prob > |r| under H0: Partial Rho=0
+
+                                                           HP            WT
+
+                                             HP       1.00000      -0.10251
+                                                                     0.3718
+
+                                             WT      -0.10251       1.00000
+                                                       0.3718

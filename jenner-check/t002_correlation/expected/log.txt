@@ -1,0 +1,42 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* the script writes to a MODEL library; point it at a scratch folder */
+4          libname model "%sysfunc(pathname(work))";
+NOTE: Libref MODEL refers to the same physical library as WORK.
+NOTE: Libref MODEL was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_74940212348145bcb035d6ae2f7ece03/work/dd824507-4a3c-4884-b707-5fcd8e6e45f8
+5
+6
+7          data newdata;
+8          input HP	MPG	VOL	SP	WT;
+9          datalines;
+91         ;
+
+NOTE: The data set WORK.NEWDATA has 81 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92         proc corr data = newdata ;
+93         VAR  HP	MPG	VOL	SP	WT  ;
+94         title "Correlation pairs -t1 ";
+95         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+96
+97         proc corr data = newdata plots = matrix ;
+98         VAR  HP	MPG	VOL	SP	WT  ;
+99         title "Correlation graph-t1(not required later) ";
+100        run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.23 seconds
+      cpu time            0.23 seconds
+      
+
+101

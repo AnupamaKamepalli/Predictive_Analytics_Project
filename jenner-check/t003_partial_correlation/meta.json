@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_partial_correlation",
+  "source_file": "MPG_Model.sas",
+  "source_blob_sha": "d45c928e39f735efa82789e8dd2fc2765f7b1b19",
+  "source_commit": "1ff7b9de58e87a1dc284e55353fefa8159c499d8",
+  "notes": "Data step plus the partial-correlation PROC CORR runs with plots=scatter(alpha=...). Statements are the author's, unchanged; the bundle adds a lone ';' line closing the datalines block, and the autoexec points the MODEL libname at a scratch folder."
+}

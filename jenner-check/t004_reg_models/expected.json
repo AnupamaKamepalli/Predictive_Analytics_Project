@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-27T00:00:00Z",
+  "_captured_run_id": "r_cad4e8aa7af044cfbcba9044938fda5f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.NEWDATA has 81 observations and 5 variables.",
+    "NOTE: The data set MODEL.CAR has 81 observations and 5 variables.",
+    "NOTE: The data set WORK.R has 5 observations and 8 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
